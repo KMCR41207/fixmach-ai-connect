@@ -9,6 +9,7 @@ export const Route = createFileRoute("/booking")({
 function BookingPage() {
   const navigate = useNavigate();
   const [step, setStep] = useState(1);
+  const [description, setDescription] = useState("");
 
   const steps = [
     { num: 1, title: "Choose Machine", icon: "🔧" },
@@ -87,21 +88,24 @@ function BookingPage() {
               placeholder="Describe what's wrong with the machine (e.g., unusual noise, error codes, smoke, overheating)..."
               rows={5}
               maxLength={500}
+              value={description}
+              onChange={(e) => setDescription(e.target.value)}
               className="w-full p-4 border border-border rounded-lg bg-background mb-2"
             />
             <p className="text-xs text-muted-foreground mb-6">Characters remaining: 500</p>
             <div className="flex gap-3">
               <button
                 onClick={() => setStep(1)}
-                className="flex-1 border border-border py-2 rounded-lg hover:bg-secondary"
+                className="flex-1 border border-border py-2 rounded-lg hover:bg-secondary transition-colors"
               >
-                Back
+                ← Back
               </button>
               <button
                 onClick={() => setStep(3)}
-                className="flex-1 bg-primary text-primary-foreground py-2 rounded-lg hover:shadow-[var(--shadow-glow)]"
+                disabled={!description.trim()}
+                className="flex-1 bg-primary text-primary-foreground py-2 rounded-lg hover:shadow-[var(--shadow-glow)] disabled:opacity-50 disabled:cursor-not-allowed transition-all"
               >
-                Next
+                Next →
               </button>
             </div>
           </div>
