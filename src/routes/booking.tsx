@@ -54,6 +54,7 @@ function BookingPage() {
         {step === 1 && (
           <div className="surface-card p-8 max-w-2xl">
             <h2 className="text-2xl font-semibold mb-6">Select Your Machine</h2>
+            <p className="text-sm text-muted-foreground mb-4">Choose from your registered machines or add a new one</p>
             <div className="space-y-3 mb-6">
               {[
                 { name: "CNC Machine - Model X200", location: "Factory Floor A" },
