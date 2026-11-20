@@ -113,8 +113,8 @@ function BookingPage() {
             <h2 className="text-2xl font-semibold mb-6">Upload Images</h2>
             <div className="border-2 border-dashed border-border rounded-lg p-12 text-center mb-6 hover:border-primary hover:bg-primary/5 transition-all cursor-pointer">
               <div className="text-4xl mb-2">📸</div>
-              <p className="font-semibold">Click or drag images here</p>
-              <p className="text-sm text-muted-foreground">PNG, JPG, MP4 up to 10MB</p>
+              <p className="font-semibold mb-1">Click or drag images here</p>
+              <p className="text-sm text-muted-foreground">PNG, JPG, MP4 up to 10MB • Multiple files supported</p>
             </div>
             <div className="flex gap-3">
               <button
