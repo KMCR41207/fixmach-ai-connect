@@ -84,9 +84,12 @@ function BookingPage() {
           <div className="surface-card p-8 max-w-2xl">
             <h2 className="text-2xl font-semibold mb-6">Describe the Issue</h2>
             <textarea
-              placeholder="Describe what's wrong with the machine..."
-              className="w-full h-32 p-4 border border-border rounded-lg bg-background mb-6"
+              placeholder="Describe what's wrong with the machine (e.g., unusual noise, error codes, smoke, overheating)..."
+              rows={5}
+              maxLength={500}
+              className="w-full p-4 border border-border rounded-lg bg-background mb-2"
             />
+            <p className="text-xs text-muted-foreground mb-6">Characters remaining: 500</p>
             <div className="flex gap-3">
               <button
                 onClick={() => setStep(1)}
