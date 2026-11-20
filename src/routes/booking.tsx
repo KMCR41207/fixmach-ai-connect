@@ -208,9 +208,9 @@ function BookingPage() {
                 <div className="text-4xl">🗺️ Live Map</div>
               </div>
               <div className="space-y-2 text-sm">
-                <div>📍 Location: 2.4 km away</div>
-                <div>⏱️ ETA: 8 minutes</div>
-                <div>📞 +91 98765 43210</div>
+                <div className="flex items-center gap-2"><span>📍</span> Location: {tech.distance} away</div>
+                <div className="flex items-center gap-2"><span>⏱️</span> ETA: {tech.eta}</div>
+                <div className="flex items-center gap-2"><span>📞</span> +91 98765 43210</div>
               </div>
             </div>
             <button className="w-full bg-primary text-primary-foreground py-2 rounded-lg">
