@@ -99,9 +99,14 @@ function DiagnosisPage() {
                   ))}
                 </div>
 
-                <div className="mb-6 p-4 bg-destructive/10 border border-destructive/30 rounded-lg">
-                  <h3 className="font-semibold text-destructive mb-2">⚠️ Safety Warnings</h3>
-                  <p className="text-sm">Hydraulic pressure anomaly detected. Ensure proper lockout before inspection.</p>
+                <div className="mb-6 p-4 bg-amber-500/10 border border-amber-500/30 rounded-lg">
+                  <h3 className="font-semibold text-amber-600 mb-2 flex items-center gap-2">
+                    <span>⚠️</span> Safety Warnings
+                  </h3>
+                  <ul className="text-sm space-y-1 list-disc list-inside">
+                    <li>Hydraulic pressure anomaly detected. Ensure proper lockout before inspection.</li>
+                    <li>Recommended to wear protective equipment during repair</li>
+                  </ul>
                 </div>
 
                 <div className="mb-6">
