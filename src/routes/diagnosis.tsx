@@ -110,7 +110,10 @@ function DiagnosisPage() {
                 </div>
 
                 <div className="mb-6">
-                  <h3 className="font-semibold mb-3">Recommended Spare Parts</h3>
+                  <div className="flex items-center justify-between mb-3">
+                    <h3 className="font-semibold">Recommended Spare Parts</h3>
+                    <span className="text-xs text-muted-foreground">Est. Total: ₹25,000</span>
+                  </div>
                   <div className="space-y-2">
                     {["Hydraulic Pump Seal Kit", "Pressure Relief Valve", "Filter Assembly"].map((part) => (
                       <div key={part} className="flex items-center gap-2 p-2 bg-secondary/30 rounded">
