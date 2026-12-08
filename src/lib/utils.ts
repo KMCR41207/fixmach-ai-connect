@@ -27,3 +27,11 @@ export function formatDate(date: Date | string): string {
     day: 'numeric',
   });
 }
+
+/**
+ * Truncate text to specified length
+ */
+export function truncate(text: string, length: number): string {
+  if (text.length <= length) return text;
+  return text.substring(0, length).trim() + '...';
+}
