@@ -127,7 +127,7 @@ function EmergencyPage() {
           <div className="mt-6 p-4 bg-primary/10 border border-primary/30 rounded-lg text-center">
             <p className="text-sm text-muted-foreground mb-3">Or speak directly with our emergency team</p>
             <button className="flex items-center justify-center gap-2 mx-auto bg-primary text-primary-foreground px-6 py-2 rounded-lg hover:shadow-[var(--shadow-glow)] font-semibold">
-              <Phone className="size-5" /> Call Emergency Support: +91-1800-FIXMACH
+              <Phone className="size-5" /> Call Emergency Support: 1800-FIX-MACH
             </button>
           </div>
         </div>
