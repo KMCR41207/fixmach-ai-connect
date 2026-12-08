@@ -61,7 +61,8 @@ function EmergencyPage() {
             {/* Machine Selection */}
             <div>
               <label className="text-sm font-medium mb-2 block">Affected Machine</label>
-              <select className="w-full px-4 py-2 border border-border rounded-lg bg-background">
+              <select required aria-label="Select affected machine" className="w-full px-4 py-2 border border-border rounded-lg bg-background">
+                <option value="">Select machine...</option>
                 <option>CNC X200 - Main Assembly Line</option>
                 <option>Hydraulic Press - Unit 2</option>
                 <option>Packaging Machine - Line 3</option>
