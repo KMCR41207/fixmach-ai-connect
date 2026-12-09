@@ -82,14 +82,14 @@ function EmergencyPage() {
 
             {/* Contact */}
             <div className="grid grid-cols-2 gap-4">
-              <div>
-                <label className="text-sm font-medium mb-2 block">Your Name</label>
-                <input type="text" placeholder="On-site contact name" className="w-full px-4 py-2 border border-border rounded-lg bg-background" />
-              </div>
-              <div>
-                <label className="text-sm font-medium mb-2 block">Phone Number</label>
-                <input type="tel" placeholder="+91 98765 43210" className="w-full px-4 py-2 border border-border rounded-lg bg-background" />
-              </div>
+            <div>
+              <label htmlFor="contact-name" className="text-sm font-medium mb-2 block">Your Name</label>
+              <input id="contact-name" type="text" required placeholder="On-site contact name" className="w-full px-4 py-2 border border-border rounded-lg bg-background" />
+            </div>
+            <div>
+              <label htmlFor="contact-phone" className="text-sm font-medium mb-2 block">Phone Number</label>
+              <input id="contact-phone" type="tel" required pattern="[0-9]{10}" placeholder="+91 98765 43210" className="w-full px-4 py-2 border border-border rounded-lg bg-background" />
+            </div>
             </div>
           </div>
 
