@@ -27,3 +27,14 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+
+## Project Structure
+
+```
+src/
+├── components/     # Reusable UI components
+├── routes/         # Page routes
+├── lib/            # Utility functions
+└── styles.css      # Global styles
+```
