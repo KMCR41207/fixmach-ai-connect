@@ -38,3 +38,19 @@ src/
 ├── lib/            # Utility functions
 └── styles.css      # Global styles
 ```
+
+
+## Environment Variables
+
+Create a `.env` file in the root directory:
+
+```env
+VITE_API_URL=your_api_url_here
+```
+
+
+## Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
