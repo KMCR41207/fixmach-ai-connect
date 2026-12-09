@@ -71,13 +71,16 @@ function EmergencyPage() {
 
             {/* Issue Description */}
             <div>
-              <label className="text-sm font-medium mb-2 block">What's the Problem?</label>
+              <label htmlFor="issue-description" className="text-sm font-medium mb-2 block">What's the Problem?</label>
               <textarea
+                id="issue-description"
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
                 placeholder="Describe the issue - unusual noise, smoke, error codes, production stopped, etc."
                 className="w-full px-4 py-2 border border-border rounded-lg bg-background h-32"
+                aria-describedby="issue-help"
               />
+              <p id="issue-help" className="text-xs text-muted-foreground mt-1">Be as specific as possible for faster diagnosis</p>
             </div>
 
             {/* Contact */}
