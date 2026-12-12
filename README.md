@@ -69,3 +69,7 @@ pm run build.
 Lint code: 
 pm run lint.
 
+## Contributing
+
+Welcome contributions! Please follow code style guidelines.
+
