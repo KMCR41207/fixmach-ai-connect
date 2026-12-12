@@ -59,3 +59,8 @@ VITE_API_URL=your_api_url_here
 Run tests with 
 pm test.
 
+## Deployment
+
+Build for production: 
+pm run build.
+
