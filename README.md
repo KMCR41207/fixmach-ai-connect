@@ -54,3 +54,8 @@ VITE_API_URL=your_api_url_here
 - `npm run dev` - Start development server
 - `npm run build` - Build for production
 - `npm run preview` - Preview production build
+## Testing
+
+Run tests with 
+pm test.
+
