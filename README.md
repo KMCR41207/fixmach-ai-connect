@@ -64,3 +64,8 @@ pm test.
 Build for production: 
 pm run build.
 
+## Code Quality
+
+Lint code: 
+pm run lint.
+
