@@ -85,3 +85,7 @@ Built with WCAG 2.1 AA compliance in mind.
 
 Optimized for fast loading and smooth interactions.
 
+## Security
+
+Report security issues to security@fixmach.ai.
+
