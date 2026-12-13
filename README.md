@@ -73,3 +73,7 @@ pm run lint.
 
 Welcome contributions! Please follow code style guidelines.
 
+## Browser Support
+
+Supports modern browsers (Chrome, Firefox, Safari, Edge).
+
