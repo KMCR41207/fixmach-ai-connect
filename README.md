@@ -89,3 +89,7 @@ Optimized for fast loading and smooth interactions.
 
 Report security issues to security@fixmach.ai.
 
+## License
+
+MIT License - see LICENSE file for details.
+
