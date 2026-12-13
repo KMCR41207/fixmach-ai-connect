@@ -77,3 +77,7 @@ Welcome contributions! Please follow code style guidelines.
 
 Supports modern browsers (Chrome, Firefox, Safari, Edge).
 
+## Accessibility
+
+Built with WCAG 2.1 AA compliance in mind.
+
