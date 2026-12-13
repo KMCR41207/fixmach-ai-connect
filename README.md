@@ -81,3 +81,7 @@ Supports modern browsers (Chrome, Firefox, Safari, Edge).
 
 Built with WCAG 2.1 AA compliance in mind.
 
+## Performance
+
+Optimized for fast loading and smooth interactions.
+
