@@ -111,3 +111,7 @@ Backend API available at /api endpoints.
 Use Prettier for formatting. Run 
 pm run format.
 
+## Component Guidelines
+
+Use functional components with hooks.
+
