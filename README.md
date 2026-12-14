@@ -93,3 +93,8 @@ Report security issues to security@fixmach.ai.
 
 MIT License - see LICENSE file for details.
 
+## FAQ
+
+### How do I get started?
+Follow the Development section above.
+
