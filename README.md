@@ -102,3 +102,7 @@ Follow the Development section above.
 
 - **Port already in use**: Change port in vite.config.ts
 
+## API Documentation
+
+Backend API available at /api endpoints.
+
