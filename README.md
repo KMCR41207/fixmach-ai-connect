@@ -106,3 +106,8 @@ Follow the Development section above.
 
 Backend API available at /api endpoints.
 
+## Code Style
+
+Use Prettier for formatting. Run 
+pm run format.
+
