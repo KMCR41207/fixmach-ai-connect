@@ -115,3 +115,8 @@ pm run format.
 
 Use functional components with hooks.
 
+## Naming Conventions
+
+- Use kebab-case for file names
+- Use PascalCase for components
+
