@@ -98,3 +98,7 @@ MIT License - see LICENSE file for details.
 ### How do I get started?
 Follow the Development section above.
 
+### Common Issues
+
+- **Port already in use**: Change port in vite.config.ts
+
