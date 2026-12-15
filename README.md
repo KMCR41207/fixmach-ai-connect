@@ -128,3 +128,7 @@ Uses React hooks for local state.
 
 TanStack Router for type-safe routing.
 
+## Styling
+
+Tailwind CSS utility classes. See styles.css for custom variables.
+
