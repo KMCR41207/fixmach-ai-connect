@@ -120,3 +120,7 @@ Use functional components with hooks.
 - Use kebab-case for file names
 - Use PascalCase for components
 
+## State Management
+
+Uses React hooks for local state.
+
