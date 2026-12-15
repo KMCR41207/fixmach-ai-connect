@@ -140,3 +140,7 @@ Use controlled components with useState.
 
 Error boundaries catch component errors.
 
+## Images
+
+Optimize images before committing.
+
