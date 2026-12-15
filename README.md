@@ -136,3 +136,7 @@ Tailwind CSS utility classes. See styles.css for custom variables.
 
 Use controlled components with useState.
 
+## Error Handling
+
+Error boundaries catch component errors.
+
