@@ -132,3 +132,7 @@ TanStack Router for type-safe routing.
 
 Tailwind CSS utility classes. See styles.css for custom variables.
 
+## Forms
+
+Use controlled components with useState.
+
