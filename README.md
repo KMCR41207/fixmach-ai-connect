@@ -144,3 +144,7 @@ Error boundaries catch component errors.
 
 Optimize images before committing.
 
+## i18n
+
+Ready for internationalization support.
+
