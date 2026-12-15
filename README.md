@@ -124,3 +124,7 @@ Use functional components with hooks.
 
 Uses React hooks for local state.
 
+## Routing
+
+TanStack Router for type-safe routing.
+
