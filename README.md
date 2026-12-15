@@ -148,3 +148,7 @@ Optimize images before committing.
 
 Ready for internationalization support.
 
+## TypeScript
+
+Strict mode enabled. See tsconfig.json.
+
