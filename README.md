@@ -152,3 +152,7 @@ Ready for internationalization support.
 
 Strict mode enabled. See tsconfig.json.
 
+## Build Optimization
+
+Production builds are automatically optimized.
+
