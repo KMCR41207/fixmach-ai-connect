@@ -168,3 +168,7 @@ Error tracking ready for integration.
 
 Browser caching enabled for static assets.
 
+## SEO
+
+Meta tags configured per route.
+
