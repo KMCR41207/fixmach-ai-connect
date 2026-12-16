@@ -164,3 +164,7 @@ GitHub Actions workflow included.
 
 Error tracking ready for integration.
 
+## Caching
+
+Browser caching enabled for static assets.
+
