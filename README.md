@@ -160,3 +160,7 @@ Production builds are automatically optimized.
 
 GitHub Actions workflow included.
 
+## Monitoring
+
+Error tracking ready for integration.
+
