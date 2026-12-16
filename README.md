@@ -156,3 +156,7 @@ Strict mode enabled. See tsconfig.json.
 
 Production builds are automatically optimized.
 
+## CI/CD
+
+GitHub Actions workflow included.
+
