@@ -176,3 +176,7 @@ Meta tags configured per route.
 
 API endpoints implement rate limiting.
 
+## Authentication
+
+Secure token-based authentication.
+
