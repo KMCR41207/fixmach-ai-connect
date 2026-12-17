@@ -188,3 +188,7 @@ Client and server-side validation.
 
 Max 10MB per file. Images optimized automatically.
 
+## Email Notifications
+
+Configured for transactional emails.
+
