@@ -192,3 +192,7 @@ Max 10MB per file. Images optimized automatically.
 
 Configured for transactional emails.
 
+## Payments
+
+Secure payment gateway integration.
+
