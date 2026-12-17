@@ -180,3 +180,7 @@ API endpoints implement rate limiting.
 
 Secure token-based authentication.
 
+## Data Validation
+
+Client and server-side validation.
+
