@@ -196,3 +196,7 @@ Configured for transactional emails.
 
 Secure payment gateway integration.
 
+## Webhooks
+
+Webhook endpoints for external integrations.
+
