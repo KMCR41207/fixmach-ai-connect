@@ -184,3 +184,7 @@ Secure token-based authentication.
 
 Client and server-side validation.
 
+## File Uploads
+
+Max 10MB per file. Images optimized automatically.
+
