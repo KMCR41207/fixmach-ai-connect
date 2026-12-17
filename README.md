@@ -172,3 +172,7 @@ Browser caching enabled for static assets.
 
 Meta tags configured per route.
 
+## Rate Limiting
+
+API endpoints implement rate limiting.
+
