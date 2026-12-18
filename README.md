@@ -212,3 +212,7 @@ Export reports as PDF and CSV.
 
 Real-time push notifications supported.
 
+## Analytics
+
+Built-in analytics tracking.
+
