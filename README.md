@@ -208,3 +208,7 @@ Full-text search across machines and technicians.
 
 Export reports as PDF and CSV.
 
+## Notifications
+
+Real-time push notifications supported.
+
