@@ -204,3 +204,7 @@ Webhook endpoints for external integrations.
 
 Full-text search across machines and technicians.
 
+## Data Export
+
+Export reports as PDF and CSV.
+
