@@ -216,3 +216,7 @@ Real-time push notifications supported.
 
 Built-in analytics tracking.
 
+## Mobile Support
+
+Fully responsive design for all screen sizes.
+
