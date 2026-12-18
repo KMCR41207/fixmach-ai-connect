@@ -200,3 +200,7 @@ Secure payment gateway integration.
 
 Webhook endpoints for external integrations.
 
+## Search
+
+Full-text search across machines and technicians.
+
