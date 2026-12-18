@@ -220,3 +220,7 @@ Built-in analytics tracking.
 
 Fully responsive design for all screen sizes.
 
+## Progressive Web App
+
+Installable as a PWA on mobile devices.
+
