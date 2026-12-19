@@ -232,3 +232,7 @@ Lighthouse score: 95+ on all metrics.
 
 Regular automated backups configured.
 
+## Disaster Recovery
+
+Full recovery procedures documented.
+
