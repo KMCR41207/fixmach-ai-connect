@@ -228,3 +228,7 @@ Installable as a PWA on mobile devices.
 
 Lighthouse score: 95+ on all metrics.
 
+## Backups
+
+Regular automated backups configured.
+
