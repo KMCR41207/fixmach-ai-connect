@@ -236,3 +236,7 @@ Regular automated backups configured.
 
 Full recovery procedures documented.
 
+---
+
+*Documentation last updated: December 2026*
+
